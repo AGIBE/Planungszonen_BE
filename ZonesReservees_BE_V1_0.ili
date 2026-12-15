@@ -99,6 +99,10 @@ MODEL ZonesReservees_BE_V1_0 (fr)
       MANDATORY CONSTRAINT DEFINED (Designation_DE) OR DEFINED (Designation_FR);
       !!@ ilivalid.msg = "Soit Abreviation_DE, soit Abreviation_FR doit être défini."
       MANDATORY CONSTRAINT DEFINED (Abreviation_DE) OR DEFINED (Abreviation_FR);
+      !!@ ilivalid.msg = "Designation_DE doit commencer par 'Zone réservée' ou 'Planungszone' et peut être complétée par un espace et un texte entre paranthèses."
+      MANDATORY CONSTRAINT Text.matches(Designation_DE, "^(Planungszone|Zone réservée)( \u0028.+\u0029)?$");
+      !!@ ilivalid.msg = "Designation_DE doit commencer par 'Zone réservée' ou 'Planungszone' et peut être complétée par un espace et un texte entre paranthèses."
+      MANDATORY CONSTRAINT Text.matches(Designation_FR, "^(Planungszone|Zone réservée)( \u0028.+\u0029)?$");
     END;
 
     CONSTRAINTS OF ZoneReservee_Geometrie =

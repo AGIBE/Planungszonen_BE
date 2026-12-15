@@ -28,8 +28,8 @@
       </ZonesReservees_BE_V1_0.ZonesReservees.Document>
 
       <ZonesReservees_BE_V1_0.ZonesReservees.ZoneReservee_Type TID="67802c0f-df76-4ad8-97d0-4c23a119224a">
-        <Designation_DE>Planungszone xy</Designation_DE>
-        <Designation_FR>Zone réservée xy</Designation_FR>
+        <Designation_DE>Planungszone (xy)</Designation_DE>
+        <Designation_FR>Zone réservée (xy)</Designation_FR>
         <Abreviation_DE>PZ xy</Abreviation_DE>
         <Abreviation_FR>ZR xy</Abreviation_FR>
         <Niveau_legislatif>Commune</Niveau_legislatif>

@@ -28,8 +28,8 @@
       </Planungszonen_BE_V1_0.Planungszonen.Dokument>
 
       <Planungszonen_BE_V1_0.Planungszonen.Planungszone_Typ TID="67802c0f-df76-4ad8-97d0-4c23a119224a">
-        <Bezeichnung_DE>Planungszone xy</Bezeichnung_DE>
-        <Bezeichnung_FR>Zone réservée xy</Bezeichnung_FR>
+        <Bezeichnung_DE>Planungszone (xy)</Bezeichnung_DE>
+        <Bezeichnung_FR>Zone réservée (xy)</Bezeichnung_FR>
         <Abkuerzung_DE>PZ xy</Abkuerzung_DE>
         <Abkuerzung_FR>ZR xy</Abkuerzung_FR>
         <Festlegung_Stufe>Gemeinde</Festlegung_Stufe>

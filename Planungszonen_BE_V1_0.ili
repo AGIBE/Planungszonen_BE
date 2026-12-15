@@ -99,6 +99,10 @@ MODEL Planungszonen_BE_V1_0 (de)
       MANDATORY CONSTRAINT DEFINED (Bezeichnung_DE) OR DEFINED (Bezeichnung_FR);
       !!@ ilivalid.msg = "Entweder Abkuerzung_DE oder Abkuerzung_FR muss definiert sein."
       MANDATORY CONSTRAINT DEFINED (Abkuerzung_DE) OR DEFINED (Abkuerzung_FR);
+      !!@ ilivalid.msg = "Bezeichnung_DE muss mit 'Planungszone' oder 'Zone réservée' beginnen und kann mit einem Leerschlag und einem Text in Klammern ergänzt werden."
+      MANDATORY CONSTRAINT Text.matches(Bezeichnung_DE, "^(Planungszone|Zone réservée)( \u0028.+\u0029)?$");
+      !!@ ilivalid.msg = "Bezeichnung_FR muss mit 'Planungszone' oder 'Zone réservée' beginnen und kann mit einem Leerschlag und einem Text in Klammern ergänzt werden."
+      MANDATORY CONSTRAINT Text.matches(Bezeichnung_FR, "^(Planungszone|Zone réservée)( \u0028.+\u0029)?$");
     END;
 
     CONSTRAINTS OF Planungszone_Geometrie =
